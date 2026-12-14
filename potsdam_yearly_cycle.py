@@ -17,7 +17,7 @@ annotated.
 Each station is rendered in three layouts (see ``LAYOUTS``): a landscape chart,
 plus Instagram-ready vertical exports (4:5 feed post and 9:16 story/reel).
 
-Targets the Meteostat 2.x functional API. See CLAUDE.md for the API caveat.
+Targets the Meteostat 2.x functional API.
 """
 
 from __future__ import annotations
